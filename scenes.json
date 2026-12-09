@@ -1,0 +1,38 @@
+[
+  {
+    "startWord": 0,
+    "mood": "thinking",
+    "title": "3 SIP Mistakes",
+    "sub": "Avoid these before you start"
+  },
+  {
+    "startWord": 10,
+    "mood": "worried",
+    "title": "Mistake #1",
+    "sub": "Stopping SIP when market falls"
+  },
+  {
+    "startWord": 19,
+    "mood": "surprised",
+    "title": "Mistake #2",
+    "sub": "Investing without research"
+  },
+  {
+    "startWord": 29,
+    "mood": "worried",
+    "title": "Mistake #3",
+    "sub": "Expecting quick 2-3 month returns"
+  },
+  {
+    "startWord": 37,
+    "mood": "happy",
+    "title": "Stay Patient",
+    "sub": "SIP is a long-term game"
+  },
+  {
+    "startWord": 45,
+    "mood": "excited",
+    "title": "Do Your Research",
+    "sub": "Educational info, not investment advice"
+  }
+]

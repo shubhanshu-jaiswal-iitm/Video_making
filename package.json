@@ -10,6 +10,7 @@
   "private": true,
   "dependencies": {
     "@remotion/cli": "4.0.538",
+    "@remotion/media-utils": "^4.0.538",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "remotion": "4.0.538"
@@ -24,6 +25,7 @@
   },
   "scripts": {
     "dev": "remotion studio",
+    "render": "remotion render Reel renders/reel.mp4 --props=reel.json",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"

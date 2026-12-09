@@ -1,0 +1,292 @@
+[
+  {
+    "word": "SIP",
+    "start_ms": 100.0,
+    "end_ms": 437.5
+  },
+  {
+    "word": "shuru",
+    "start_ms": 450.0,
+    "end_ms": 712.5
+  },
+  {
+    "word": "karne",
+    "start_ms": 725.0,
+    "end_ms": 1012.5
+  },
+  {
+    "word": "se",
+    "start_ms": 1025.0,
+    "end_ms": 1200.0
+  },
+  {
+    "word": "pehle",
+    "start_ms": 1212.5,
+    "end_ms": 1637.5
+  },
+  {
+    "word": "ye",
+    "start_ms": 1650.0,
+    "end_ms": 1762.5
+  },
+  {
+    "word": "teen",
+    "start_ms": 1775.0,
+    "end_ms": 2062.5
+  },
+  {
+    "word": "galtiyan",
+    "start_ms": 2075.0,
+    "end_ms": 2487.5
+  },
+  {
+    "word": "mat",
+    "start_ms": 2500.0,
+    "end_ms": 2700.0
+  },
+  {
+    "word": "karna",
+    "start_ms": 2712.5,
+    "end_ms": 3175.0
+  },
+  {
+    "word": "Pehli",
+    "start_ms": 4037.5,
+    "end_ms": 4450.0
+  },
+  {
+    "word": "galti",
+    "start_ms": 4462.5,
+    "end_ms": 4962.5
+  },
+  {
+    "word": "market",
+    "start_ms": 5187.5,
+    "end_ms": 5700.0
+  },
+  {
+    "word": "gire",
+    "start_ms": 5712.5,
+    "end_ms": 6012.5
+  },
+  {
+    "word": "toh",
+    "start_ms": 6025.0,
+    "end_ms": 6150.0
+  },
+  {
+    "word": "SIP",
+    "start_ms": 6162.5,
+    "end_ms": 6412.5
+  },
+  {
+    "word": "band",
+    "start_ms": 6425.0,
+    "end_ms": 6737.5
+  },
+  {
+    "word": "kar",
+    "start_ms": 6750.0,
+    "end_ms": 6912.5
+  },
+  {
+    "word": "dena",
+    "start_ms": 6925.0,
+    "end_ms": 7325.0
+  },
+  {
+    "word": "Doosri",
+    "start_ms": 8200.0,
+    "end_ms": 8900.0
+  },
+  {
+    "word": "bina",
+    "start_ms": 9137.5,
+    "end_ms": 9500.0
+  },
+  {
+    "word": "soche",
+    "start_ms": 9512.5,
+    "end_ms": 10000.0
+  },
+  {
+    "word": "kisi",
+    "start_ms": 10012.5,
+    "end_ms": 10362.5
+  },
+  {
+    "word": "bhi",
+    "start_ms": 10375.0,
+    "end_ms": 10587.5
+  },
+  {
+    "word": "fund",
+    "start_ms": 10600.0,
+    "end_ms": 10962.5
+  },
+  {
+    "word": "mein",
+    "start_ms": 10975.0,
+    "end_ms": 11137.5
+  },
+  {
+    "word": "paisa",
+    "start_ms": 11150.0,
+    "end_ms": 11587.5
+  },
+  {
+    "word": "daal",
+    "start_ms": 11600.0,
+    "end_ms": 11875.0
+  },
+  {
+    "word": "dena",
+    "start_ms": 11887.5,
+    "end_ms": 12300.0
+  },
+  {
+    "word": "Teesri",
+    "start_ms": 13175.0,
+    "end_ms": 13837.5
+  },
+  {
+    "word": "do-teen",
+    "start_ms": 14075.0,
+    "end_ms": 14575.0
+  },
+  {
+    "word": "mahine",
+    "start_ms": 14587.5,
+    "end_ms": 14962.5
+  },
+  {
+    "word": "mein",
+    "start_ms": 14975.0,
+    "end_ms": 15125.0
+  },
+  {
+    "word": "returns",
+    "start_ms": 15137.5,
+    "end_ms": 15625.0
+  },
+  {
+    "word": "ki",
+    "start_ms": 15637.5,
+    "end_ms": 15862.5
+  },
+  {
+    "word": "ummeed",
+    "start_ms": 15875.0,
+    "end_ms": 16287.5
+  },
+  {
+    "word": "rakhna",
+    "start_ms": 16300.0,
+    "end_ms": 16812.5
+  },
+  {
+    "word": "SIP",
+    "start_ms": 17675.0,
+    "end_ms": 18062.5
+  },
+  {
+    "word": "lambe",
+    "start_ms": 18075.0,
+    "end_ms": 18462.5
+  },
+  {
+    "word": "time",
+    "start_ms": 18475.0,
+    "end_ms": 18812.5
+  },
+  {
+    "word": "ka",
+    "start_ms": 18825.0,
+    "end_ms": 18987.5
+  },
+  {
+    "word": "khel",
+    "start_ms": 19000.0,
+    "end_ms": 19325.0
+  },
+  {
+    "word": "hai",
+    "start_ms": 19337.5,
+    "end_ms": 19650.0
+  },
+  {
+    "word": "sabr",
+    "start_ms": 19775.0,
+    "end_ms": 20162.5
+  },
+  {
+    "word": "rakho",
+    "start_ms": 20175.0,
+    "end_ms": 20662.5
+  },
+  {
+    "word": "Ye",
+    "start_ms": 21525.0,
+    "end_ms": 21800.0
+  },
+  {
+    "word": "sirf",
+    "start_ms": 21812.5,
+    "end_ms": 22150.0
+  },
+  {
+    "word": "jaankari",
+    "start_ms": 22162.5,
+    "end_ms": 22800.0
+  },
+  {
+    "word": "hai",
+    "start_ms": 22812.5,
+    "end_ms": 23037.5
+  },
+  {
+    "word": "investment",
+    "start_ms": 23187.5,
+    "end_ms": 23912.5
+  },
+  {
+    "word": "advice",
+    "start_ms": 23925.0,
+    "end_ms": 24425.0
+  },
+  {
+    "word": "nahi",
+    "start_ms": 24437.5,
+    "end_ms": 24812.5
+  },
+  {
+    "word": "Invest",
+    "start_ms": 25675.0,
+    "end_ms": 26200.0
+  },
+  {
+    "word": "karne",
+    "start_ms": 26212.5,
+    "end_ms": 26512.5
+  },
+  {
+    "word": "se",
+    "start_ms": 26525.0,
+    "end_ms": 26687.5
+  },
+  {
+    "word": "pehle",
+    "start_ms": 26700.0,
+    "end_ms": 27100.0
+  },
+  {
+    "word": "research",
+    "start_ms": 27112.5,
+    "end_ms": 27600.0
+  },
+  {
+    "word": "karo",
+    "start_ms": 27612.5,
+    "end_ms": 28012.5
+  }
+]
